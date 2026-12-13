@@ -7,8 +7,8 @@
 #include <ESP8266WiFi.h>
 #include <BlynkSimpleEsp8266.h>
 
-const char* ssid = "Redmi 11 Prime 5G";    // Replace with your Wi-Fi SSID
-const char* password = "kavya@123";  // Replace with your Wi-Fi password
+const char* ssid = "YOUR_WIFI_NAME";    // Replace with your Wi-Fi SSID
+const char* password = "YOUR_WIFI_PASSWORD";  // Replace with your Wi-Fi password
 
 #define BLYNK_VIRTUAL_PIN V0   // Define virtual pin for email widget
 
