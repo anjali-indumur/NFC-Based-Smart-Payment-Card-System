@@ -53,7 +53,7 @@ void setup()
   WiFi.mode(WIFI_STA);
   
   /* Put your WIFI Name and Password here */
-  WiFiMulti.addAP("saiii","Godknows");
+  WiFiMulti.addAP("YOUR_WIFI_NAME","YOUR_WIFI_PASSWORD");
 
   /* Set BUZZER as OUTPUT */
   pinMode(BUZZER, OUTPUT);
