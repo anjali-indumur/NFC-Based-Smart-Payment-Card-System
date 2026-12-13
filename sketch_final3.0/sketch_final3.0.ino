@@ -20,7 +20,7 @@ MFRC522 mfrc522(SS_PIN, RST_PIN);   // MFRC522 setup
 MFRC522::MIFARE_Key key;            // Key for authentication
 
 int blockNum = 2;  // Block to read/write
-byte blockData[16] = {"Pavan_sai"};  // Data to write into the card
+byte blockData[16] = {"anjali"};  // Data to write into the card
 byte bufferLen = 18;
 byte readBlockData[18];
 
